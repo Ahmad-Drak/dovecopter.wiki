@@ -4,7 +4,7 @@ Welcome to the dovecopter wiki!
 
 ***
 
-odroid <==> pixhawk (Serial 4 port) 
+odroid <==> pixhawk (Serial 4 port) <br/>
 emlid reach rtk <==> pixhawk (Serial 2 port) 
 
 
