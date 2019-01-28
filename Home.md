@@ -4,8 +4,8 @@ Welcome to the dovecopter wiki!
 
 ***
 
-odroid <==> pixhawk (Serial 4 port)
-emlid reach rtk <==> pixhawk (Serial 2 port)
+odroid <==> pixhawk (Serial 4 port) 
+emlid reach rtk <==> pixhawk (Serial 2 port) 
 
 
 # General steps for setting up and flying dovecopter
@@ -23,8 +23,8 @@ emlid reach rtk <==> pixhawk (Serial 2 port)
 ***
 
 ###  For emlid reach rtk unit (rover)
-* -GPS_TYPE2 : 1 (1 means auto conection i.e will automatically find out that messeges are ERB)
-* -SERIAL2_PROTOCOL : 5 (meaning GPS)
-* -SERIAL2_BAUD : 57 (same as baud setup in the base emlid unit)
-* -GPS_AUTO_SWITCH : 1 (auto switch to best GPS solution)
-* -GPS_INJECT_TO : 1 or 127 (1 means second gps unit (emlid) 127 means all unites)
+* GPS_TYPE2 : 1 (1 means auto conection i.e will automatically find out that messeges are ERB)
+* SERIAL2_PROTOCOL : 5 (meaning GPS)
+* SERIAL2_BAUD : 57 (same as baud setup in the base emlid unit)
+* GPS_AUTO_SWITCH : 1 (auto switch to best GPS solution)
+* GPS_INJECT_TO : 1 or 127 (1 means second gps unit (emlid) 127 means all unites)
