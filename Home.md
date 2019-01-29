@@ -11,7 +11,7 @@ emlid reach rtk <==> pixhawk (Serial 2 port)
 # General steps for setting up and flying dovecopter
 
 ***
-
+* make sure the center of mass is balanced and centered. Check this by checking of the drone tips to one side more than the other. If so, make the battery base/aliminum plate to adjust and lock the COM.
 
 # Simulators (and procedure for each)
 
