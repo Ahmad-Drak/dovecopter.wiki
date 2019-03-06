@@ -28,3 +28,7 @@ emlid reach rtk <==> pixhawk (Serial 2 port)
 * SERIAL2_BAUD : 57 (same as baud setup in the base emlid unit)
 * GPS_AUTO_SWITCH : 1 (auto switch to best GPS solution)
 * GPS_INJECT_TO : 1 or 127 (1 means second gps unit (emlid) 127 means all unites)
+
+###  For odroid xu4 companion PC
+* SERIAL4_PROTOCOL : 1
+* SERIAL4_BAUD : 1500
