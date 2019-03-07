@@ -40,8 +40,16 @@ emlid reach rtk <==> pixhawk (Serial 2 port)
 
 * install linux image on emmc (ubuntu mate 16.04)
 * install DroneKit-python (DKPY2.0)
-* `sudo apt-get update    #Update the list of packages in the software center
+* `sudo apt-get update
+
 sudo apt-get install screen python-wxgtk2.8 python-matplotlib python-opencv python-pip python-numpy python-dev libxml2-dev libxslt-dev python-lxml
-sudo pip install future
-sudo pip install pymavlink
-sudo pip install mavproxy`
+
+pip install future
+
+pip install pymavlink
+
+pip install mavproxy
+
+pip install dronekit
+
+pip install dronekit-sitl`
