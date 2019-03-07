@@ -42,7 +42,8 @@ emlid reach rtk <==> pixhawk (Serial 2 port)
 * install DroneKit-python (DKPY2.0)
 *
  `sudo apt-get update
-sudo apt-get install screen python-wxgtk2.8 python-matplotlib python-opencv python-pip python-numpy python-dev libxml2-dev libxslt-dev python-lxml
+sudo apt-get install screen python-wxgtk2.8 #might 2.8 might be depressiated, use python-wxgtk3.0 instead
+sudo apt-get install python-matplotlib python-opencv python-pip python-numpy python-dev libxml2-dev libxslt-dev python-lxml
 pip install future
 pip install pymavlink
 pip install mavproxy
