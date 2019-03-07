@@ -32,3 +32,11 @@ emlid reach rtk <==> pixhawk (Serial 2 port)
 ###  For odroid xu4 companion PC
 * SERIAL4_PROTOCOL : 1
 * SERIAL4_BAUD : 1500
+
+
+# Setting up Odroid
+
+***
+
+* install linux image on emmc (ubuntu mate 16.04)
+* install DroneKit-python (DKPY2.0)
