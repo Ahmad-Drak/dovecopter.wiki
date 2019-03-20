@@ -53,5 +53,6 @@ pip install dronekit-sitl  `
 
 * enable auto-login, add `autologin-user=odroid` in the file /etc/share/lightdm/lightdm.conf.d/50-slick-greeter.conf
 * add the following lines to /etc/rc.local and wifi AP starts automatically `sudo ifconfig wlan0 192.168.1.20 #make sure the ip address is the same as the once used in /etc/network/interfaces.d  sudo service hostapd start  sudo service dnsmasq start`
+* since hotspot only works with etc plugged in, change the timeout value in /etc/dhcp/dhcpclient.conf to 5 or 10
 * ssh into odroid: `ssh odroid@192.168.1.20`
 * to find all ip address connected to network `nmap -sP 192.168.1.20/24`
