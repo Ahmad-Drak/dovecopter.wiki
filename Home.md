@@ -51,4 +51,5 @@ pip install dronekit-sitl  `
 
 * setup odroid access point to connect to it and ssh into drone for dev. Follow steps at odroid wiki [Odroid Wireless AP wiki](https://wiki.odroid.com/accessory/connectivity/wifi/wireless_ap_mode) for odroid xu4, running ubuntu mate 18.04 kernel 4.x, wifi module 3
 
-* add script to run on startup so login is disabled and wifi AP starts automatically
+* enable auto-login, add `autologin-user=odroid` in the file /etc/share/lightdm/lightdm.conf.d/50-slick-greeter.conf
+* add the following lines to /etc/rc.local and wifi AP starts automatically `sudo ifconfig wlan0 192.168.1.20 #make sure the ip address is the same as the once used in /etc/network/interfaces.d  sudo service hostapd start  sudo service dnsmasq start`
