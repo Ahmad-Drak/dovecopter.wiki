@@ -49,4 +49,4 @@ pip install mavproxy
 pip install dronekit  
 pip install dronekit-sitl  `
 
-*setup odroid access point to connect to it and ssh into drone for dev. Follow steps at odroid wiki [Odroid Wireless AP wiki](https://wiki.odroid.com/accessory/connectivity/wifi/wireless_ap_mode) for odroid xu4, running ubuntu mate 18.04 kernel 4.x, wifi module 3
+* setup odroid access point to connect to it and ssh into drone for dev. Follow steps at odroid wiki [Odroid Wireless AP wiki](https://wiki.odroid.com/accessory/connectivity/wifi/wireless_ap_mode) for odroid xu4, running ubuntu mate 18.04 kernel 4.x, wifi module 3
