@@ -60,7 +60,7 @@ pip install dronekit-sitl  `
  echo "MavProxy is already running"
 else
  cd /home/odroid
- screen -S MavProxy -d -m -s /bin/bash mavproxy.py --master=/dev/ttyUSB0 --baudrate 1500000 --out udpbcast:192.168.1.255:14550 --aircraft DoveCopter
+ screen -L -d -m -S MavProxy -s /bin/bash mavproxy.py --master=/dev/ttyUSB0 --baudrate 1500000 --out udpbcast:192.168.1.255:14550 --aircraft DoveCopter
  #python /home/odroid/GitHub/ardupilot-balloon-finder/scripts/colour_finder_web.py #ONLY USE THIS IF YOU WANT A SCRIPT TO RUN ON LAUNCH
  echo "started MavProxy type screen -x to view"
 fi`
