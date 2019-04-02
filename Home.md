@@ -55,4 +55,13 @@ pip install dronekit-sitl  `
 * add the following lines to /etc/rc.local and wifi AP starts automatically `sudo ifconfig wlan0 192.168.1.20 #make sure the ip address is the same as the once used in /etc/network/interfaces.d  sudo service hostapd start  sudo service dnsmasq start`
 * since hotspot only works with etc plugged in, change the timeout value in /etc/dhcp/dhcpclient.conf to 5 or 10
 * ssh into odroid: `ssh odroid@192.168.1.20`
+* add the following to the ./bashrc file so mavproxy runs automatically at boot
+`if screen -list | grep -q "MavProxy"; then
+ echo "MavProxy is already running"
+else
+ cd /home/odroid
+ screen -S MavProxy -d -m -s /bin/bash mavproxy.py --master=/dev/ttyUSB0 --baudrate 1500000 --out udpbcast:192.168.1.255:14550 --aircraft DoveCopter
+ #python /home/odroid/GitHub/ardupilot-balloon-finder/scripts/colour_finder_web.py #ONLY USE THIS IF YOU WANT A SCRIPT TO RUN ON LAUNCH
+ echo "started MavProxy type screen -x to view"
+fi`
 * to find all ip address connected to network `nmap -sP 192.168.1.20/24`
