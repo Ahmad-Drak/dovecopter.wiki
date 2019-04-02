@@ -31,7 +31,7 @@ emlid reach rtk <==> pixhawk (Serial 2 port)
 
 ###  For odroid xu4 companion PC
 * SERIAL4_PROTOCOL : 1
-* SERIAL4_BAUD : 1500
+* SERIAL4_BAUD : 1500000
 
 
 # Setting up Odroid
