@@ -19,12 +19,12 @@ emlid reach rtk <==> pixhawk (Serial 2 port)
 AirSim uses the UnrealEngine to simulate the 3D environment. We need an account there so they provide the code.
 * Register at [UnrealEngine.com](https://www.unrealengine.com) for a free developer account
 * Connect your GitHub account to the unreal engine account you created (done at your profile on unrealengine.com)
-* clone the UnrealEngine `git clone -b 4.18 https://github.com/EpicGames/UnrealEngine.git` 
+* clone the UnrealEngine `git clone -b 4.18 https://github.com/EpicGames/UnrealEngine.git` \
 **Note:** at the time of making this wiki, version 4.18 is only supported on linux for AirSim.
-* build it
-` cd UnrealEngine`
-` ./Setup.sh  `
-`./GenerateProjectFiles.sh `
+* build it \
+` cd UnrealEngine`\
+` ./Setup.sh  `\
+`./GenerateProjectFiles.sh `\
 ` make`
 
 
@@ -55,27 +55,30 @@ AirSim uses the UnrealEngine to simulate the 3D environment. We need an account 
 * install linux image on emmc (ubuntu mate 16.04)
 * install DroneKit-python (DKPY2.0) and the dependencies below
 
-`sudo apt-get update  
-sudo apt-get install screen python-wxgtk2.8 python-matplotlib python-opencv python-pip python-numpy python-dev libxml2-dev libxslt-dev python-lxml  
-pip install future  
-pip install pymavlink  
-pip install mavproxy  
-pip install dronekit  
-pip install dronekit-sitl  `
+`sudo apt-get update  `\
+`sudo apt-get install screen python-wxgtk2.8 python-matplotlib python-opencv python-pip python-numpy python-dev libxml2-dev libxslt-dev python-lxml`  \
+`pip install future `\
+`pip install pymavlink ` \
+`pip install mavproxy ` \
+`pip install dronekit`  \
+`pip install dronekit-sitl` 
 
 * setup odroid access point to connect to it and ssh into drone for dev. Follow steps at odroid wiki [Odroid Wireless AP wiki](https://wiki.odroid.com/accessory/connectivity/wifi/wireless_ap_mode) for odroid xu4, running ubuntu mate 18.04 kernel 4.x, wifi module 3
 
-* enable auto-login, add `autologin-user=odroid` in the file /etc/share/lightdm/lightdm.conf.d/50-slick-greeter.conf
-* add the following lines to /etc/rc.local and wifi AP starts automatically `sudo ifconfig wlan0 192.168.1.20 #make sure the ip address is the same as the once used in /etc/network/interfaces.d  sudo service hostapd start  sudo service dnsmasq start`
+* enable auto-login, add \ `autologin-user=odroid` in the file /etc/share/lightdm/lightdm.conf.d/50-slick-greeter.conf` \
+* add the following lines to /etc/rc.local and wifi AP starts automatically \
+`sudo ifconfig wlan0 192.168.1.20 #make sure the ip address is the same as the once used in /etc/network/interfaces.d` \
+ `sudo service hostapd start` \
+ `sudo service dnsmasq start` \
 * since hotspot only works with etc plugged in, change the timeout value in /etc/dhcp/dhcpclient.conf to 5 or 10
-* ssh into odroid: `ssh odroid@192.168.1.20`
+* ssh into odroid: \ `ssh odroid@192.168.1.20`
 * add the following to the ./bashrc file so mavproxy runs automatically at boot
-`if screen -list | grep -q "MavProxy"; then
- echo "MavProxy is already running"
-else
- cd /home/odroid
- screen -L -d -m -S MavProxy -s /bin/bash mavproxy.py --master=/dev/ttyUSB0 --baudrate 1500000 --out udpbcast:192.168.1.255:14550 --aircraft DoveCopter
- #python /home/odroid/GitHub/ardupilot-balloon-finder/scripts/colour_finder_web.py #ONLY USE THIS IF YOU WANT A SCRIPT TO RUN ON LAUNCH
- echo "started MavProxy type screen -x to view"
-fi`
-* to find all ip address connected to network `nmap -sP 192.168.1.20/24`
+`if screen -list | grep -q "MavProxy"; then` \
+ `echo "MavProxy is already running"`\
+`else`\
+ `cd /home/odroid`\
+ `screen -L -d -m -S MavProxy -s /bin/bash mavproxy.py --master=/dev/ttyUSB0 --baudrate 1500000 --out udpbcast:192.168.1.255:14550 --aircraft DoveCopter`\
+ `#python /home/odroid/GitHub/ardupilot-balloon-finder/scripts/colour_finder_web.py #ONLY USE THIS IF YOU WANT A SCRIPT TO RUN ON LAUNCH`\
+ `echo "started MavProxy type screen -x to view"`\
+`fi`
+* to find all ip address connected to network  `nmap -sP 192.168.1.20/24`
