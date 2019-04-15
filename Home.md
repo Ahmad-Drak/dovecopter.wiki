@@ -2,7 +2,7 @@ Welcome to the dovecopter wiki!
 
 # Hardware connections
 
-***
+
 
 odroid <==> pixhawk (Serial 4 port) <br/>
 emlid reach rtk <==> pixhawk (Serial 2 port) 
@@ -10,7 +10,7 @@ emlid reach rtk <==> pixhawk (Serial 2 port)
 
 # General steps for setting up and flying dovecopter
 
-***
+
 * make sure the center of mass is balanced and centered. Check this by checking of the drone tips to one side more than the other. If so, make the battery base/aliminum plate to adjust and lock the COM.
 
 # Simulators (and procedure for each)
@@ -32,9 +32,9 @@ AirSim uses the UnrealEngine to simulate the 3D environment. We need an account 
 ***
 
 
-# dovecopter parameters (for serial connections)
+# Dovecopter parameters (for serial connections)
 
-***
+
 
 ###  For emlid reach rtk unit (rover)
 * GPS_TYPE2 : 1 (1 means auto conection i.e will automatically find out that messeges are ERB)
@@ -50,7 +50,7 @@ AirSim uses the UnrealEngine to simulate the 3D environment. We need an account 
 
 # Setting up Odroid
 
-***
+
 
 * install linux image on emmc (ubuntu mate 16.04)
 * install DroneKit-python (DKPY2.0) and the dependencies below
