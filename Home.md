@@ -19,8 +19,13 @@ emlid reach rtk <==> pixhawk (Serial 2 port)
 AirSim uses the UnrealEngine to simulate the 3D environment. We need an account there so they provide the code.
 * Register at [UnrealEngine.com](https://www.unrealengine.com) for a free developer account
 * Connect your GitHub account to the unreal engine account you created (done at your profile on unrealengine.com)
-* clone the UnrealEngine `git clone -b 4.18 https://github.com/EpicGames/UnrealEngine.git` **Note:** at the time of making this wiki, version 4.18 is only supported on linux for AirSim.
-* build it `cd UnrealEngine <br/> ./Setup.sh  ./GenerateProjectFiles.sh  make`
+* clone the UnrealEngine `git clone -b 4.18 https://github.com/EpicGames/UnrealEngine.git` 
+**Note:** at the time of making this wiki, version 4.18 is only supported on linux for AirSim.
+* build it
+` cd UnrealEngine`
+` ./Setup.sh  `
+`./GenerateProjectFiles.sh `
+` make`
 
 
 * refer to [UnrealEngine wiki](https://docs.unrealengine.com/en-us/Platforms/Linux/BeginnerLinuxDeveloper/SettingUpAnUnrealWorkflow) and/or [AirSim wiki](https://microsoft.github.io/AirSim/docs/build_linux/) for more info.
