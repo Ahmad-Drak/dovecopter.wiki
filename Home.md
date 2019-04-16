@@ -27,6 +27,15 @@ AirSim uses the UnrealEngine to simulate the 3D environment. We need an account 
 `./GenerateProjectFiles.sh `\
 ` make`
 
+* Check that the engine is working by launching the editor: \
+`cd UnrealEngine/Engine/Binaries/Linux/ ` \
+`./UE4Editor`
+
+* Now clone AirSim and build it \
+`git clone https://github.com/Microsoft/AirSim.git` \
+`cd AirSim` \
+`./setup.sh` \
+`./build.sh` 
 
 * refer to [UnrealEngine wiki](https://docs.unrealengine.com/en-us/Platforms/Linux/BeginnerLinuxDeveloper/SettingUpAnUnrealWorkflow) and/or [AirSim wiki](https://microsoft.github.io/AirSim/docs/build_linux/) for more info.
 ***
