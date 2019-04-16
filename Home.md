@@ -37,6 +37,18 @@ AirSim uses the UnrealEngine to simulate the 3D environment. We need an account 
 `./setup.sh` \
 `./build.sh` 
 
+* Setup and build the Unreal environment for AirSim \
+-start the UnrealEngine editor \
+`cd UnrealEngine/Engine/Binaries/Linux/UE4Editor` \
+`./UE4Editor`
+-Click on Projects tab, Browse button and then navigate to `AirSim/Unreal/Environments/Blocks/Blocks.uproject` \
+-If you get prompted for incompatible version and conversion, select In-place conversion which is usually under "More" options. \
+-If you get prompted for missing modules, make sure to select No so you don't exit. \
+-Finally, when prompted with building AirSim, select Yes. \
+-Press the Play button in Unreal Editor.
+
+
+
 * refer to [UnrealEngine wiki](https://docs.unrealengine.com/en-us/Platforms/Linux/BeginnerLinuxDeveloper/SettingUpAnUnrealWorkflow) and/or [AirSim wiki](https://microsoft.github.io/AirSim/docs/build_linux/) for more info.
 ***
 
