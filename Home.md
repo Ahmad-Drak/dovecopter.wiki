@@ -13,6 +13,16 @@ emlid reach rtk <==> pixhawk (Serial 2 port)
 
 * make sure the center of mass is balanced and centered. Check this by checking of the drone tips to one side more than the other. If so, make the battery base/aliminum plate to adjust and lock the COM.
 
+
+
+
+# PX4 flight stack firmaware build and deploy to Pixhawk_v2 controller
+
+* Install toolchain and dependencies [here](https://dev.px4.io/en/setup/dev_env_linux.html)
+* build the firmware based on the hardware we have (we have Nuttx based pixhawk v2[this](https://docs.px4.io/en/flight_controller/pixhawk.html)) [here](https://dev.px4.io/en/setup/building_px4.html)
+* upload firmware via terminal or via qgroundcontrol
+
+
 # Simulators (and procedure for each)
 
 ### Microsoft AirSim with PX4 flight stack
