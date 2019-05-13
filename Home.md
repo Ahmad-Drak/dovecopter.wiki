@@ -21,11 +21,36 @@ emlid reach rtk <==> pixhawk (Serial 2 port)
 * Install toolchain and dependencies [here](https://dev.px4.io/en/setup/dev_env_linux.html)
 * build the firmware based on the hardware we have (we have Nuttx based pixhawk v2[this](https://docs.px4.io/en/flight_controller/pixhawk.html)) [here](https://dev.px4.io/en/setup/building_px4.html)
 * upload firmware via terminal or via qgroundcontrol
+* to upload firmware via terminal \
+` cd px4/Firmware`\
+` make px4_fmu_v2_default #build firmware for PX4 HW. sometimes the build directory has to be deleted before a new make command`\
+` make px4_fmu_v2_default upload #uploads to PX4 HW immediately`\
+` make px4_sitl_default #to make the SITL firmware`\
+` make px4_sitl_default jmavsim #to make the SITL firmware and launch jmavsim simulator`\
+` make px4_sitl_default gazebo #to make the SITL firmware and launch gazebo simulator`\
+` make px4_sitl_default gazebo_typhoon_h480 #to make the SITL firmware and launch gazebo simulator with typhoon hexa drone`\
+
+
+* The syntax to call `make` with a particular configuration and initialization file is: \ 
+`make [CONFIGURATION_TARGET] [VIEWER_MODEL_DEBUGGER]` \
+where CONFIGURATION_TARGET: has the format [OS_][PLATFORM][_FEATURE] \
+        OS: posix, nuttx, qurt \
+        PLATFORM: sitl (or in principle any platform supported among the different OS: bebop, eagle, excelsior, etc.) \
+        FEATURE: A particular high level feature - for example to cross-compile or to run tests. In most cases this is default. \
+
+where VIEWER_MODEL_DEBUGGER: has the format [SIMULATOR]_[MODEL][_DEBUGGER] \
+    SIMULATOR: This is the simulator ("viewer") to launch and connect: gazebo, jmavsim \
+    MODEL: The vehicle model to use (e.g. iris, rover, tailsitter, etc). The environment variable PX4_SIM_MODEL will be set to the selected model, which is then used in the startup script to select appropriate parameters. It also ensures that the simulator (gazebo) loads the correct model (we explain how to find available options in the next section). \
+    DEBUGGER: Debugger to (optionally) use: none, ide, gdb, lldb, ddd, valgrind, callgrind \
+
+* Note: You can get a list of all available configuration targets using the command: `make list_config_targets`
+* Note:  You can get a list of all available VIEWER_MODEL_DEBUGGER options using the command: `make px4 list_vmd_make_targets`
+
 
 
 # Simulators (and procedure for each)
 
-### Microsoft AirSim with PX4 flight stack
+### Microsoft AirSim with PX4 flight stack (HITL)
 AirSim uses the UnrealEngine to simulate the 3D environment. We need an account there so they provide the code.
 * Register at [UnrealEngine.com](https://www.unrealengine.com) for a free developer account
 * Connect your GitHub account to the unreal engine account you created (done at your profile on unrealengine.com)
@@ -60,7 +85,25 @@ AirSim uses the UnrealEngine to simulate the 3D environment. We need an account 
 
 
 * refer to [UnrealEngine wiki](https://docs.unrealengine.com/en-us/Platforms/Linux/BeginnerLinuxDeveloper/SettingUpAnUnrealWorkflow) and/or [AirSim wiki](https://microsoft.github.io/AirSim/docs/build_linux/) for more info.
+
+NOTE: this is HITL simulation. The PX4 controller should be connected via USB to the PC, likewise for the RC.
 ***
+
+
+### Gazebo (SITL)
+
+* This is SITL simulation of the PX4 flight stack along with the Gazebo simulator. HITL is possible and will be covered in the next section).
+* An RC (FrSky) is also used and connected via USB to the PC.
+* Make sure the PX4 firmware was downloaded and built (look at firmware build section above)
+* Launch gazebo and PX4 fimrware \
+`cd px4/Firmware` \
+`make px4_sitl_default gazebo_typhoon_h480 #launches gazebo with hexa drone` \
+
+* You can use FrSky RC to fly the drone. Make sure the RC is plugged in via USB. 
+* In Qgroundcontrol change the parameter `COM_RC_IN_MODE` to 2 (RC checks) (This is some sort of bug, usually the param value should be 1 but it didnt work.) Set param to value 2 then perform radio (not joystick) calibration. It should work now.
+* For more info [https://dev.px4.io/en/simulation/gazebo.html](https://dev.px4.io/en/simulation/gazebo.html)
+* For more info on the joystick [https://docs.qgroundcontrol.com/en/SetupView/Joystick.html](https://docs.qgroundcontrol.com/en/SetupView/Joystick.html)
+
 
 
 # Dovecopter parameters (for serial connections)
