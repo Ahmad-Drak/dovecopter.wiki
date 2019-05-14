@@ -101,6 +101,7 @@ NOTE: this is HITL simulation. The PX4 controller should be connected via USB to
 
 * You can use FrSky RC to fly the drone. Make sure the RC is plugged in via USB. 
 * In Qgroundcontrol change the parameter `COM_RC_IN_MODE` to 2 (RC checks) (This is some sort of bug, usually the param value should be 1 but it didnt work.) Set param to value 2 then perform radio (not joystick) calibration. It should work now.
+* If you want to use RC then launch QGC before the simulator
 * For more info [https://dev.px4.io/en/simulation/gazebo.html](https://dev.px4.io/en/simulation/gazebo.html)
 * For more info on the joystick [https://docs.qgroundcontrol.com/en/SetupView/Joystick.html](https://docs.qgroundcontrol.com/en/SetupView/Joystick.html)
 
