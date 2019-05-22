@@ -156,4 +156,8 @@ NOTE: this is HITL simulation. The PX4 controller should be connected via USB to
  `#python /home/odroid/GitHub/ardupilot-balloon-finder/scripts/colour_finder_web.py #ONLY USE THIS IF YOU WANT A SCRIPT TO RUN ON LAUNCH`\
  `echo "started MavProxy type screen -x to view"`\
 `fi`
+
+# MISC
+
 * to find all ip address connected to network  `nmap -sP 192.168.1.20/24`
+* to start a virtual environment in python (needed for pyFlightAnaylysis) `virtualenv -p /usr/bin/python3.6 Vpy36 #do this once` then to start the virtualenvironment `source Vpy36/bin/activate` then you can cd into pyFlightAnalysis/src and 'python analysis.py'
