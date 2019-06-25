@@ -105,7 +105,7 @@ NOTE: this is HITL simulation. The PX4 controller should be connected via USB to
 * For more info [https://dev.px4.io/en/simulation/gazebo.html](https://dev.px4.io/en/simulation/gazebo.html)
 * For more info on the joystick [https://docs.qgroundcontrol.com/en/SetupView/Joystick.html](https://docs.qgroundcontrol.com/en/SetupView/Joystick.html)
 
-* To build a new plugin (model, world, system, sensor plugins) for Gazebo: \
+* To build a new plugin (model, world, system, sensor plugins) for Gazebo:(to construct a geofence in gazebo for example) \
 ** create a new cpp file (gazebo_test_plugin.cpp) in /home/ahmad/px4/Firmware/Tools/sitl_gazebo/src and write the code of what this plugin will do (refer to [Gazebo Tutorials](http://gazebosim.org/tutorials?cat=write_plugin) and [Example tutorial](http://gazebosim.org/tutorials?tut=plugins_model&cat=write_plugin)) \
 ** In the CMakeLists.txt (in /home/ahmad/px4/Firmware/Tools/sitl_gazebo) add the following lines in their respective places `add_library(gazebo_test_plugin SHARED gazebo_test_plugin.cc) \
 target_link_libraries(gazebo_test_plugin ${GAZEBO_LIBRARIES})` \
