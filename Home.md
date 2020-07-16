@@ -15,6 +15,7 @@ X8R SBUS connected to pixhawk RC (not SBUS) <br/>
 sequoia+: go to web browser, 192.168.47.1 <br/>
 RTK gps: Rover: 10.20.130.56(?) , Base: 10.20.130.41(?), standalone: 192.168.42.1 (pass: emlidreach OR dovecopter) <br/>
 Odroid: confect to it via wifi at this address 10.20.130.70(?) or maybe 192.168.60.9(?), password: dovecopter(?) <br/>
+GoPro wifi: pass:goprohero1 (or maybe default pass: goprohero) <br/>
 
 # General steps for setting up and flying dovecopter
 
