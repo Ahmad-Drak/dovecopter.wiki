@@ -6,7 +6,9 @@ Welcome to the dovecopter wiki!
 
 odroid <==> pixhawk (Serial 4 port) <br/>
 emlid reach rtk <==> pixhawk (Serial 2 port) 
-
+gimbal pitch and roll connected to channel 9 and 10 on X8R transceiver (port 1 and 2)
+landing gear connected to channel 11 on X8R transceiver (port 3)
+X8R SBUS connected to pixhawk RC (not SBUS)
 
 # General steps for setting up and flying dovecopter
 
