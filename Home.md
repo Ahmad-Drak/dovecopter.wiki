@@ -5,16 +5,16 @@ Welcome to the dovecopter wiki!
 
 
 odroid <==> pixhawk (Serial 4 port) <br/>
-emlid reach rtk <==> pixhawk (Serial 2 port) 
-gimbal pitch and roll connected to channel 9 and 10 on X8R transceiver (port 1 and 2)
-landing gear connected to channel 11 on X8R transceiver (port 3)
-X8R SBUS connected to pixhawk RC (not SBUS)
+emlid reach rtk <==> pixhawk (Serial 2 port) <br/>
+gimbal pitch and roll connected to channel 9 and 10 on X8R transceiver (port 1 and 2) <br/>
+landing gear connected to channel 11 on X8R transceiver (port 3) <br/>
+X8R SBUS connected to pixhawk RC (not SBUS) <br/>
 
 # Ip address and passwords
 
-sequoia+: go to web browser, 192.168.47.1
-RTK gps: Rover: 10.20.130.56(?) , Base: 10.20.130.41(?), standalone: 192.168.42.1 (pass: emlidreach OR dovecopter)
-Odroid: confect to it via wifi at this address 10.20.130.70(?) or maybe 192.168.60.9(?), password: dovecopter(?)
+sequoia+: go to web browser, 192.168.47.1 <br/>
+RTK gps: Rover: 10.20.130.56(?) , Base: 10.20.130.41(?), standalone: 192.168.42.1 (pass: emlidreach OR dovecopter) <br/>
+Odroid: confect to it via wifi at this address 10.20.130.70(?) or maybe 192.168.60.9(?), password: dovecopter(?) <br/>
 
 # General steps for setting up and flying dovecopter
 
