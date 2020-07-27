@@ -22,7 +22,11 @@ GoPro wifi: pass:goprohero1 (or maybe default pass: goprohero) <br/>
 
 * make sure the center of mass is balanced and centered. Check this by checking of the drone tips to one side more than the other. If so, make the battery base/aliminum plate to adjust and lock the COM.
 
+* do all HW checks. Check the pre-flight checklist. make sure all HW is responding and healthy, including px4, cameras, multispectral, motors, telemetry link
 
+* make sure emergency planning is done: RTL works?, emergency landing site secured? launch/landing site secured?
+
+* check multispectral camera settings, connect to camera wifi, go to web browser enter ipaddress listed above, check the needed settings for capture
 
 
 # PX4 flight stack firmaware build and deploy to Pixhawk_v2 controller
