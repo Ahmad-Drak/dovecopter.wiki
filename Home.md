@@ -28,6 +28,8 @@ GoPro wifi: pass:goprohero1 (or maybe default pass: goprohero) <br/>
 
 * check multispectral camera settings, connect to camera wifi, go to web browser enter ipaddress listed above, check the needed settings for capture
 
+* check weather conditions and update logbook with all info
+
 
 # PX4 flight stack firmaware build and deploy to Pixhawk_v2 controller
 
